@@ -10,4 +10,6 @@ jobs:
         run: echo "Hello this is first workflow in github actions"
       - name: Bye Github actions
         run: echo "Bye Github actions"
+      - name: intentially break the workflow
+        run: exit 1
         
