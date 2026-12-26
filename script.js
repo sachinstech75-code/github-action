@@ -1,1 +1,1 @@
-console.log("hello this is testing scri
+console.log("hello this is testing script js");
