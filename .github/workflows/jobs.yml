@@ -21,7 +21,7 @@ jobs:
 
     validate-code:
         runs-on: ubuntu-latest
-        # needs: [validate-html-file,validate-js-file]
+        needs: [validate-html-file,validate-js-file]
         steps:
             - name: get-repocode
               uses: actions/checkout@v4
